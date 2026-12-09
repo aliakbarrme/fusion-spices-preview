@@ -1,0 +1,63 @@
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-display-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-display-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Text";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-text-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Text";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-text-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/crimson-pro-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/crimson-pro-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/crimson-pro-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:500;font-display:swap;src:url("../fonts/crimson-pro-latin-500-italic.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/crimson-pro-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/crimson-pro-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Phosphor-Light";src:url("../fonts/Phosphor-Light.woff2") format("woff2");font-display:block}
+.ph-light{font-family:"Phosphor-Light"!important;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;display:inline-block}
+.ph-light.ph-buildings:before{content:"\e102"}
+.ph-light.ph-calendar-blank:before{content:"\e10a"}
+.ph-light.ph-check-circle:before{content:"\e184"}
+.ph-light.ph-envelope-simple:before{content:"\e218"}
+.ph-light.ph-list:before{content:"\e2f0"}
+.ph-light.ph-lock-simple:before{content:"\e308"}
+.ph-light.ph-x:before{content:"\e4f6"}
+@font-face{font-family:"Phosphor-Fill";src:url("../fonts/Phosphor-Fill.woff2") format("woff2");font-display:block}
+.ph-fill{font-family:"Phosphor-Fill"!important;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;display:inline-block}
+.ph-fill.ph-diamond:before{content:"\e1ec"}
+.ph-fill.ph-map-pin:before{content:"\e316"}
+.ph-fill.ph-paper-plane-tilt:before{content:"\e398"}
+.ph-fill.ph-phone:before{content:"\e3b8"}
+@font-face{font-family:"Phosphor";src:url("../fonts/Phosphor.woff2") format("woff2");font-display:block}
+.ph{font-family:"Phosphor"!important;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;display:inline-block}
+.ph.ph-arrow-circle-right:before{content:"\e02e"}
+.ph.ph-arrow-right:before{content:"\e06c"}
+.ph.ph-arrows-clockwise:before{content:"\e094"}
+.ph.ph-briefcase:before{content:"\e0ee"}
+.ph.ph-building-office:before{content:"\e0ff"}
+.ph.ph-buildings:before{content:"\e102"}
+.ph.ph-cake:before{content:"\e780"}
+.ph.ph-calendar-blank:before{content:"\e10a"}
+.ph.ph-calendar-check:before{content:"\e712"}
+.ph.ph-camera:before{content:"\e10e"}
+.ph.ph-caret-down:before{content:"\e136"}
+.ph.ph-chat-circle-dots:before{content:"\e16c"}
+.ph.ph-chef-hat:before{content:"\ed8e"}
+.ph.ph-clipboard-text:before{content:"\e198"}
+.ph.ph-clock:before{content:"\e19a"}
+.ph.ph-credit-card:before{content:"\e1d2"}
+.ph.ph-envelope-simple:before{content:"\e218"}
+.ph.ph-flower-lotus:before{content:"\e6cc"}
+.ph.ph-fork-knife:before{content:"\e262"}
+.ph.ph-handshake:before{content:"\e582"}
+.ph.ph-heart:before{content:"\e2a8"}
+.ph.ph-leaf:before{content:"\e2da"}
+.ph.ph-lightning:before{content:"\e2de"}
+.ph.ph-list-checks:before{content:"\eadc"}
+.ph.ph-map-pin:before{content:"\e316"}
+.ph.ph-martini:before{content:"\e31c"}
+.ph.ph-medal:before{content:"\e320"}
+.ph.ph-monitor:before{content:"\e32e"}
+.ph.ph-music-notes:before{content:"\e340"}
+.ph.ph-phone:before{content:"\e3b8"}
+.ph.ph-seal-check:before{content:"\e606"}
+.ph.ph-sparkle:before{content:"\e6a2"}
+.ph.ph-truck:before{content:"\e4b4"}
+.ph.ph-user:before{content:"\e4c2"}
+.ph.ph-users:before{content:"\e4d6"}
+.ph.ph-users-three:before{content:"\e68e"}
