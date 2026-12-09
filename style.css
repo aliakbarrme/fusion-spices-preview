@@ -442,7 +442,7 @@ form.sent .ok{display:block;animation:pop .6s var(--ease-o)}
 }
 @media (max-width:700px){.leaf{display:none}.cta::before,.cta::after{width:46px;height:40px;top:-20px}}
 
-@font-face{font-family:"Montserrat";font-weight:600;font-display:swap;src:url("../fonts/montserrat-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:600;font-display:swap;src:url("montserrat-latin-600-normal.woff2") format("woff2")}
 
 /* ================= HOME (mockup 8, mesures en u = px @1024) ================= */
 .home .hd-sep{display:none}

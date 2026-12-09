@@ -1,14 +1,14 @@
-@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-display-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-display-latin-400-italic.woff2") format("woff2")}
-@font-face{font-family:"DM Serif Text";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-text-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"DM Serif Text";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/dm-serif-text-latin-400-italic.woff2") format("woff2")}
-@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/crimson-pro-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/crimson-pro-latin-400-italic.woff2") format("woff2")}
-@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/crimson-pro-latin-500-normal.woff2") format("woff2")}
-@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:500;font-display:swap;src:url("../fonts/crimson-pro-latin-500-italic.woff2") format("woff2")}
-@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/crimson-pro-latin-600-normal.woff2") format("woff2")}
-@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/crimson-pro-latin-600-italic.woff2") format("woff2")}
-@font-face{font-family:"Phosphor-Light";src:url("../fonts/Phosphor-Light.woff2") format("woff2");font-display:block}
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url("dm-serif-display-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url("dm-serif-display-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Text";font-style:normal;font-weight:400;font-display:swap;src:url("dm-serif-text-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Serif Text";font-style:italic;font-weight:400;font-display:swap;src:url("dm-serif-text-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:400;font-display:swap;src:url("crimson-pro-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:400;font-display:swap;src:url("crimson-pro-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:500;font-display:swap;src:url("crimson-pro-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:500;font-display:swap;src:url("crimson-pro-latin-500-italic.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:normal;font-weight:600;font-display:swap;src:url("crimson-pro-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Crimson Pro";font-style:italic;font-weight:600;font-display:swap;src:url("crimson-pro-latin-600-italic.woff2") format("woff2")}
+@font-face{font-family:"Phosphor-Light";src:url("Phosphor-Light.woff2") format("woff2");font-display:block}
 .ph-light{font-family:"Phosphor-Light"!important;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;display:inline-block}
 .ph-light.ph-buildings:before{content:"\e102"}
 .ph-light.ph-calendar-blank:before{content:"\e10a"}
@@ -17,13 +17,13 @@
 .ph-light.ph-list:before{content:"\e2f0"}
 .ph-light.ph-lock-simple:before{content:"\e308"}
 .ph-light.ph-x:before{content:"\e4f6"}
-@font-face{font-family:"Phosphor-Fill";src:url("../fonts/Phosphor-Fill.woff2") format("woff2");font-display:block}
+@font-face{font-family:"Phosphor-Fill";src:url("Phosphor-Fill.woff2") format("woff2");font-display:block}
 .ph-fill{font-family:"Phosphor-Fill"!important;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;display:inline-block}
 .ph-fill.ph-diamond:before{content:"\e1ec"}
 .ph-fill.ph-map-pin:before{content:"\e316"}
 .ph-fill.ph-paper-plane-tilt:before{content:"\e398"}
 .ph-fill.ph-phone:before{content:"\e3b8"}
-@font-face{font-family:"Phosphor";src:url("../fonts/Phosphor.woff2") format("woff2");font-display:block}
+@font-face{font-family:"Phosphor";src:url("Phosphor.woff2") format("woff2");font-display:block}
 .ph{font-family:"Phosphor"!important;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;display:inline-block}
 .ph.ph-arrow-circle-right:before{content:"\e02e"}
 .ph.ph-arrow-right:before{content:"\e06c"}
